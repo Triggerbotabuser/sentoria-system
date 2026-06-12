@@ -1,0 +1,33 @@
+{
+  "bot": {
+    "name": "Sentoria System",
+    "version": "1.0.0",
+    "footer": "Sentoria System © All Rights Reserved",
+    "footerIcon": ""
+  },
+  "colors": {
+    "primary": "#1a1a2e",
+    "secondary": "#e94560",
+    "accent": "#ffffff",
+    "success": "#00d2d3",
+    "warning": "#feca57",
+    "error": "#ff6b6b",
+    "embedDark": "#2f3136",
+    "embedDarker": "#23272a",
+    "embedDarkest": "#1a1a2e"
+  },
+  "roles": {
+    "acceptedRole": "1462451160731619359"
+  },
+  "channels": {
+    "logChannel": "1515107793370353695"
+  },
+  "permissions": {
+    "adminOnly": true
+  },
+  "banners": {
+    "main": "https://i.imgur.com/your-banner-url.png",
+    "general": "https://i.imgur.com/your-banner-url.png",
+    "tickets": "https://i.imgur.com/your-banner-url.png"
+  }
+}
